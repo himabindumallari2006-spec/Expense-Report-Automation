@@ -1,0 +1,25 @@
+EXPENSE REPORT
+
+Monthly Spending:
+2026-01    8300.0
+2026-02    9000.0
+2026-03    7250.0
+
+Category Spending:
+Entertainment    3600.0
+Food             5900.0
+Shopping         9200.0
+Travel           5850.0
+
+Top 3 Expenses Each Month:
+2026-01 Shopping 1500 Bag
+2026-01 Shopping 1200 Clothes
+2026-01 Shopping 800 Shoes
+2026-02 Shopping 1300 Bag
+2026-02 Shopping 1100 Shoes
+2026-02 Shopping 900 Dress
+2026-03 Shopping 1400 Clothes
+2026-03 Shopping 1000 Shoes
+2026-03 Travel 900 Train
+
+Skipped Rows: 1
